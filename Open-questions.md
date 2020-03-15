@@ -6,7 +6,7 @@ Since the feature +consonantal refers to constriction in the oral tract, maybe w
 ## +ARGH
 Nuosu Yi has vowels that convey the distinct auditory impression of some sort of +ARGH, especially _yr ur_. This +ARGH is typically written with a retraction diacritic, so _yr ur_ are [ɿ̠ ꭒ̠]. See [sich1238-2](http://www.indexphonemica.net/doculects/sich1238-2). (For the phonetics of these segments, there are a few helpful videos: [here](https://www.youtube.com/watch?v=m43KpZ_90d4) and [here](https://www.youtube.com/watch?v=YNl9qK3trDQ).)
 
-What is this featurally? In Yi it's probably just +low (ɛ̠ a̠ ɔ̠ e/i ɤ/ɯ o/u + ɿ ꭒ ɿ̠ ꭒ̠), but in Bai, it's a feature of tones. 
+What is this featurally? In Yi it's probably just `+low` (ɛ̠ a̠ ɔ̠ e/i ɤ/ɯ o/u + ɿ ꭒ ɿ̠ ꭒ̠), but in Bai, it's a feature of tones. Calling it `+low` won't work: in most languages in which it appears, it's orthogonal to height, phonologically if not phonetically.
 
 PHOIBLE's featuralization treats the retraction diacritic as `-anterior;+distributed`, which is obviously incorrect but still enough to enable search. The following queries will display more attestations of +ARGH:
 - `any +syllabic;-anterior;+distributed`
@@ -18,12 +18,30 @@ Most of these are from Namkung 1996.
 (Link [here](https://www.jstor.org/stable/4420272).)
 
 Six valves:
-1. Glottal vocal fold adduction and abduction. "Adduction (for voicing), abduction (for breath), and longitudinal stretching (for increasing pitch) are all glottal activities."
+1. Glottal vocal fold adduction and abduction. "Adduction (for voicing), abduction (for breath), and longitudinal stretching (for increasing pitch) are all glottal activities." But V1 activation must be distinct from voice; in breathy-voiced vowels, V1 isn't activated.
 2. "Ventricular incursion": partial covering and damping of the adducted glottal vocal fold vibration by the ventricular folds. "One could distinguish two degrees of this valve, partial incursion and complete covering. Catford (1977) ... says that completely covered ventricular stops occur in several Caucasian languages." (?!)
 3. Sphincteric compression of the arytenoids and aryepiglottic folds forwards and upwards by means of the thyroarytenoid muscle complex.
 4. "Epiglotto-pharyngeal construction": retraction of the tongue and epiglottis moving backwards and downwards, culminating in extreme cases in full closure onto the pharyngeal wall, by means of the hyoglossus muscles.
 5. Laryngeal raising by the suprahyoid muscle group, i.e. the anterior and posterior digastric, stylohyoid, geniohyoid and hyoglossus (and, conversely, lowering by the suprahyoid muscle group).
 6. "Pharyngeal narrowing": inward constriction of the pharynx walls due to the sphincteric action of the superior/middle/inferior pharyngeal constrictors.
+
+| Language  | Phonation    | voice | V1 | V2 | V3 | V4 | V5 | V6 |
+| --------  | ---------    | ----- | -- | -- | -- | -- | -- | -- |
+| Bai       | modal        |   +   | +  | -  | -  | -  | -  | -  |
+| Bai       | breathy      |   +   | -  | -  | -  | -  | L  | -  |
+| Bai       | harsh        |   +   | +  | +  | +  | -  | R  | -  |
+| Bor Dinka | modal        |   +   | +  | -  | -  | -  | -  | -  |
+| Bor Dinka | breathy      |   +   | -  | -  | -  | -  | L  | -  |
+| Bor Dinka | harsh        |   +   | +  | +  | +  | +  | R  | +  |
+| Bor Dinka | faucal       |   +   | +  | -  | -  | -  | L  | -  |
+| Somali    | -constricted |   +   | +  | -  | -  | -  | L  | -  |
+| Somali    | harsh        |   +   | +  | +  | +  | +  | R  | +  |
+| Amis      | [ʡ] +stress  |   -   | +  | +  | +  | +  | R  | +  |
+| Amis      | [ʡ] -stress  |   -   | +  | +  | +  | -  | R  | -  |
+| Kabiye    | -constricted |   +   | +  | -  | -  | -  | L  | -  |
+| Kabiye    | +constricted |   +   | +  | -  | +  | +  | R  | +  |
+
+(L = lowered larynx, R = raised larynx)
 
 # Vowel velarization
 Appears in Rgyalrongic, e.g. [zbua1234-2](http://www.indexphonemica.net/doculects/zbua1234-2).
