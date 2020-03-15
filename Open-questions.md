@@ -14,13 +14,34 @@ PHOIBLE's featuralization treats the retraction diacritic as `-anterior;+distrib
 
 Most of these are from Namkung 1996.
 
+## Edmonson & Esling 2006
+(Link [here](https://www.jstor.org/stable/4420272).)
+
+Six valves:
+1. Glottal vocal fold adduction and abduction. "Adduction (for voicing), abduction (for breath), and longitudinal stretching (for increasing pitch) are all glottal activities."
+2. "Ventricular incursion": partial covering and damping of the adducted glottal vocal fold vibration by the ventricular folds. "One could distinguish two degrees of this valve, partial incursion and complete covering. Catford (1977) ... says that completely covered ventricular stops occur in several Caucasian languages." (?!)
+3. Sphincteric compression of the arytenoids and aryepiglottic folds forwards and upwards by means of the thyroarytenoid muscle complex.
+4. "Epiglotto-pharyngeal construction": retraction of the tongue and epiglottis moving backwards and downwards, culminating in extreme cases in full closure onto the pharyngeal wall, by means of the hyoglossus muscles.
+5. Laryngeal raising by the suprahyoid muscle group, i.e. the anterior and posterior digastric, stylohyoid, geniohyoid and hyoglossus (and, conversely, lowering by the suprahyoid muscle group).
+6. "Pharyngeal narrowing": inward constriction of the pharynx walls due to the sphincteric action of the superior/middle/inferior pharyngeal constrictors.
+
 # Vowel velarization
 Appears in Rgyalrongic, e.g. [zbua1234-2](http://www.indexphonemica.net/doculects/zbua1234-2).
+
+Howe suggests [-ATR] for pharyngealized vowels, but also for English 'lax' vowels - this won't work.
 
 # Tones
 PHOIBLE's featural model doesn't handle tones very well. Then again, neither do we; some languages contrast tone with tonelessness, and maybe we ought to be able to represent tonelessness? (Right now you can find these by searching for doculects with only one tone, but if tonelessness contrasts with more than one tone that doesn't work.)
 
-Tone contours can probably be handled the same way as diphthongs.
+Tone contours can probably be handled the same way as diphthongs. Howe agrees.
+
+Howe suggests `[±upper_register]` (H/L) and `[±raised_pitch]` (h/l):
+- Hh: 'extra-high'
+- Hl: 'high'
+- Lh: 'mid'
+- Ll: 'low'
+
+But IPA distinguishes five levels of tone, not four, and it's possible for languages to distinguish between five levels, e.g. Bench. (IIRC this is contested?)
 
 ## Consonantal tone?
 
