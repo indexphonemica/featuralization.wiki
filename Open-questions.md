@@ -34,3 +34,6 @@ I don't think this should be too difficult; /j˥/ could just be /j/ plus `+tone`
 
 ## The super-high tone 
 We have a 'super-high tone' needed for Bai etc. (˥́) but that's probably never actually _contrastive_, so we can probably just treat it like a high tone.
+
+# Postvelars
+Should read [Sylak-Glassman 2014](https://escholarship.org/content/qt50v3m3g6/qt50v3m3g6.pdf) at some point.
