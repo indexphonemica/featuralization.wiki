@@ -22,5 +22,15 @@ PHOIBLE's featural model doesn't handle tones very well. Then again, neither do 
 
 Tone contours can probably be handled the same way as diphthongs.
 
+## Consonantal tone?
+
+[Gradin 1966](http://www.mksjournal.org/archives/mks/pdf/2:41-53.pdf): Jeh (Mon-Khmer) has a coda tone-bearing consonant /j˥/. (-s > -jh > -j˥, parallel to -h > -˥.) Gradin gives us an out and interprets this as a 'tightly bound sequence' /jh/.
+
+Andersen 1994 (doi:10.1080/03740463.1994.10420392): Lugbara (Central Sudanic) word-initial non-glottalized voiced consonants can bear a low tone, originating diachronically from the low tone of an elided word-initial high vowel preceding a syllable bearing a nonlow tone. In phrase-medial position, this low tone is realized as a contour to low on the preceding word's final syllable, but in phrase-initial position, the low tone is realized on the initial consonant.
+
+Neither of these examples has direct implications for IPHON, but they demonstrate the possibility that there might be genuine tightly-bound consonantal tone, in which case we'll have to work out how to represent that.
+
+I don't think this should be too difficult; /j˥/ could just be /j/ plus `+tone` and whatever feature bundle we use to represent `high_tone`. (`+high_tone;-mid_tone;-low_tone`?)
+
 ## The super-high tone 
 We have a 'super-high tone' needed for Bai etc. (˥́) but that's probably never actually _contrastive_, so we can probably just treat it like a high tone.
