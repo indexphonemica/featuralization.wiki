@@ -50,6 +50,8 @@ Appears in Rgyalrongic, e.g. [zbua1234-2](http://www.indexphonemica.net/doculect
 
 Howe suggests [-ATR] for pharyngealized vowels, but also for English 'lax' vowels - this won't work.
 
+Sylak-Glassman 2014: "Uvularization, then, most likely exists phonetically, especially in the sense of it being an “upper pharyngeal” constriction, as is suggested in Czaykowska-Higgins (1987). However, no language appears to contrast uvularization and pharyngealization." IIRC Japhug has ɣV corresponding to Vˠ elsewhere in Rgyalrongic, so velarization is likely at least _phonetically_ real, but in the absence of a contrast between vowel velarization and uvular-/pharyngealization, we could just fold vowel velarization into that. This would not be ideal, but it'd work if we really can't figure out anything else.
+
 # Tones
 PHOIBLE's featural model doesn't handle tones very well. Then again, neither do we; some languages contrast tone with tonelessness, and maybe we ought to be able to represent tonelessness? (Right now you can find these by searching for doculects with only one tone, but if tonelessness contrasts with more than one tone that doesn't work.)
 
@@ -82,4 +84,46 @@ It's technically possible to get five elements out of three features. Cf. a feat
 We have a 'super-high tone' needed for Bai etc. (˥́) but that's probably never actually _contrastive_, so we can probably just treat it like a high tone.
 
 # Postvelars
-Should read [Sylak-Glassman 2014](https://escholarship.org/content/qt50v3m3g6/qt50v3m3g6.pdf) at some point.
+[Sylak-Glassman 2014](https://escholarship.org/content/qt50v3m3g6/qt50v3m3g6.pdf)ː
+| C    | [round] | [front] | [raised] | [open] | [ce] | [cg] | [sg] | [cont] | [voi] |
+| ---- | ------- | ------- | -------- | ------ | ---- | ---- | ---- | ------ | ----- |
+| q    | \-      | \-      | +        | +      | \-   | \-   | \-   | \-     | \-    |
+| qʷ   | +       | \-      | +        | +      | \-   ǀ \-   | \-   | \-     | \-    |
+| qʲ   | \-      | +       | +        | +      | \-   ǀ \-   | \-   | \-     | \-    |
+| qˤ   | \-      | \-      | +        | +      | +    ǀ \-   | \-   | \-     | \-    |
+| qˤʷ  | +       | \-      | +        | +      | +    ǀ \-   | \-   | \-     | \-    |
+| qʰ   | \-      | \-      | +        | +      | \-   ǀ \-   | +    | \-     | \-    |
+| qʷʰ  | +       | \-      | +        | +      | \-   ǀ \-   | +    | \-     | \-    |
+| q’   | \-      | \-      | +        | +      | \-   ǀ +    | \-   | \-     | \-    |
+| qʷ’  | +       | \-      | +        | +      | \-   ǀ +    | \-   | \-     | \-    |
+| qʲ’  | \-      | +       | +        | +      | \-   ǀ +    | \-   | \-     | \-    |
+| qˤ’  | \-      | \-      | +        | +      | +    ǀ +    | \-   | \-     | \-    |
+| qˤʷ’ | +       | \-      | +        | +      | +    ǀ +    | \-   | \-     | \-    |
+| ɢ    | \-      | \-      | +        | +      | \-   ǀ \-   | \-   | \-     | +     |
+| ɢʷ   | +       | \-      | +        | +      | \-   ǀ \-   | \-   | \-     | +     |
+| ɢˤ   | \-      | \-      | +        | +      | +    ǀ \-   | \-   | \-     | +     |
+| ɢˤʷ  | +       | \-      | +        | +      | +    ǀ \-   | \-   | \-     | +     |
+| ɢʱ   | \-      | \-      | +        | +      | \-   ǀ \-   | +    | \-     | +     |
+| ɢˀ   | \-      | \-      | +        | +      | \-   ǀ +    | \-   | \-     | +     |
+| χ    | \-      | \-      | +        | +      | \-   ǀ \-   | \-   | +      | \-    |
+| χʷ   | +       | \-      | +        | +      | \-   ǀ \-   | \-   | +      | \-    |
+| χʲ   | \-      | +       | +        | +      | \-   ǀ \-   | \-   | +      | \-    |
+| χˤ   | \-      | \-      | +        | +      | +    ǀ \-   | \-   | +      | \-    |
+| χˤʷ  | +       | \-      | +        | +      | +    ǀ \-   | \-   | +      | \-    |
+| ʁ    | \-      | \-      | +        | +      | \-   ǀ \-   | \-   | +      | +     |
+| ʁʷ   | +       | \-      | +        | +      | \-   ǀ \-   | \-   | +      | +     |
+| ʁʲ   | \-      | +       | +        | +      | \-   ǀ \-   | \-   | +      | +     |
+| ʁˤ   | \-      | \-      | +        | +      | +    ǀ \-   | \-   | +      | +     |
+| ʁˤʷ  | +       | \-      | +        | +      | +    ǀ \-   | \-   | +      | +     |
+| ħ    | \-      | \-      | \-       | +      | +    ǀ \-   | \-   | +      | \-    |
+| ħʷ   | +       | \-      | \-       | +      | +    ǀ \-   | \-   | +      | \-    |
+| ʕ    | \-      | \-      | \-       | +      | +    ǀ \-   | \-   | +      | +     |
+| ʕʷ   | +       | \-      | \-       | +      | +    ǀ \-   | \-   | +      | +     |
+| ʡ    | \-      | \-      | \-       | +      | +    ǀ \-   | \-   | \-     | \-    |
+| ʡʷ   | +       | \-      | \-       | +      | +    ǀ \-   | \-   | \-     | \-    |
+| ʔ    | \-      | \-      | \-       | \-     | \-   ǀ +    | \-   | \-     | \-    |
+| ʔʷ   | +       | \-      | \-       | \-     | \-   ǀ +    | \-   | \-     | \-    |
+| h    | \-      | \-      | \-       | \-     | \-   ǀ \-   | +    | +      | \-    |
+| hʷ   | +       | \-      | \-       | \-     | \-   ǀ \-   | +    | +      | \-    |
+| hˤ   | \-      | \-      | \-       | \-     | +    ǀ \-   | +    | +      | \-    |
+| ɦ    | \-      | \-      | \-       | \-     | \-   ǀ \-   | +    | +      | +     |
