@@ -158,6 +158,6 @@ We have a 'super-high tone' needed for Bai etc. (˥́) but that's probably never
 | hˤ   | \-      | \-      | \-       | \-     | +    | \-   | +    | +      | \-    |
 | ɦ    | \-      | \-      | \-       | \-     | \-   | \-   | +    | +      | +     |
 
-This 'imports' Esling's articulatory featuralization of vowels, which we don't want to use because it's bad for search. Specifically, Esling 2005 (doi:10.1353/cjl.2007.0007). Then again, we _technically_ need to be able to distinguish between /e/ and /e̝/, which is hard to do with the traditional six-height model. ([kens1248-1](http://www.indexphonemica.net/doculects/kens1248-1) contrasts them. My guess is that the contrast is close to that between Spanish _e_ and German _ee_ (disregarding length, of course); I find it hard to distinguish German _ee ie_, but have no such problem with Spanish _e i_, although Spanish [e] sounds higher than English [ɛ].)
+This 'imports' Esling's articulatory featuralization of vowels, which we don't want to use because it's bad for search. Specifically, Esling 2005 (doi:10.1353/cjl.2007.0007). Then again, we _technically_ need to be able to distinguish between /e/ and /e̝/, which is hard to do with the traditional six-height model. ([kens1248-1](http://www.indexphonemica.net/doculects/kens1248-1) contrasts them. My guess is that the contrast is close to that between Minnesotan FACE and German _ee_ (disregarding length, of course); I find it hard to distinguish German _ee ie_.)
 
  
