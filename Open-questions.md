@@ -4,7 +4,7 @@ An important note: the goal should not be to come up with the one true featurali
 From [here](https://raw.githubusercontent.com/defseg/pshrimp-scripts/master/underspecified.txt):
 
 ## ʰC vs. ʰCʰ
-Needed for a handful of Tibetan dialects. These are honestly probably clusters, but `+,-sg` for ʰC doesn't provide a way to handle ʰCʰ unless we special-case it as `+,-,+sg`.
+Needed for a handful of Tibetan dialects. These are honestly probably clusters, but `+,-sg` for ʰC doesn't provide a way to handle ʰCʰ unless we special-case it as `+,-,+sg`. Which would be reasonable for search.
 
 ## Kʷ vs. Pˠʷ vs. KPʷ
 
