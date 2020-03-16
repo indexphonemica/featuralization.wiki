@@ -1,3 +1,5 @@
+An important note: the goal should not be to come up with the one true featuralization, but to facilitate search. Facilitating search means adhering to standard featural models where they exist, but hacks are OK as long as they're transparent and unambiguous. (The PHOIBLE-based model's interpretation of the Tibeto-Burman vowel retraction diacritic as `-anterior;+distributed` is clearly wrong, but unambiguous: all vowels and tones that 'are' `-anterior;+distributed` are really retracted.)
+
 # Fricated vowels
 Since the feature +consonantal refers to constriction in the oral tract, maybe we can just call these +consonantal? Clouse would I think agree; Lakes Plain superhigh/fricated vowels developed from the loss of a final consonant (-ig -ub > ɿ ꭒ), so maybe this is just transfer of +consonantal to the vowel. But surely there's more research on this...?
 
