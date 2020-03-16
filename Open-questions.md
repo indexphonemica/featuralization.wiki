@@ -51,7 +51,7 @@ Howe suggests [-ATR] for pharyngealized vowels, but also for English 'lax' vowel
 # Tones
 PHOIBLE's featural model doesn't handle tones very well. Then again, neither do we; some languages contrast tone with tonelessness, and maybe we ought to be able to represent tonelessness? (Right now you can find these by searching for doculects with only one tone, but if tonelessness contrasts with more than one tone that doesn't work.)
 
-Tone contours can probably be handled the same way as diphthongs. Howe agrees.
+Tone contours can probably be handled the same way as diphthongs. Howe agrees. This is awkward, but we'll likely just have to live with it.
 
 Howe suggests `[±upper_register]` (H/L) and `[±raised_pitch]` (h/l):
 - Hh: 'extra-high'
@@ -59,7 +59,7 @@ Howe suggests `[±upper_register]` (H/L) and `[±raised_pitch]` (h/l):
 - Lh: 'mid'
 - Ll: 'low'
 
-But IPA distinguishes five levels of tone, not four, and it's possible for languages to distinguish between five levels, e.g. Bench. (IIRC this is contested?)
+But IPA distinguishes five levels of tone, not four, and it's possible for languages to distinguish between five levels, e.g. Bench. (IIRC this is contested? - no, maybe for Bench but as per Hyman 2010 there's also Kam)
 
 ## Consonantal tone?
 
@@ -70,6 +70,11 @@ Andersen 1994 (doi:10.1080/03740463.1994.10420392): Lugbara (Central Sudanic) wo
 Neither of these examples has direct implications for IPHON, but they demonstrate the possibility that there might be genuine tightly-bound consonantal tone, in which case we'll have to work out how to represent that.
 
 I don't think this should be too difficult; /j˥/ could just be /j/ plus `+tone` and whatever feature bundle we use to represent `high_tone`. (`+high_tone;-mid_tone;-low_tone`?)
+
+## Privative features
+[Hyman 2010](https://www.academia.edu/24409054/Do_Tones_Have_Features): The standard binary-featural analysis produces four tones, which is a problem since some languages have five level tones. You could add a third feature, but there's no obvious way to prune the eight options down to five. "To conclude, there seems to be little advantage to treating tones other than the way that most tonologists treat them: as privative elements that are related to each other through their relative and scalar phonetic properties".
+
+It's technically possible to get five elements out of three features. Cf. a featural construction of vowel height where `+low` can only appear given `-high` but `±lax` (or `±RTR` or what have you) is orthogonal to the two other height features. This produces six vowel heights. To get five vowel heights, remove one branch of the tree: for example, restrict `+lax` to only appear given `-high` as well. `-high` then has four possible height feature values, but `+high` only has one, since it necessarily implies `-low -lax`. But this construction is awkward and ad hoc, and has no value other than meeting the universal. Privative features would be better.
 
 ## The super-high tone 
 We have a 'super-high tone' needed for Bai etc. (˥́) but that's probably never actually _contrastive_, so we can probably just treat it like a high tone.
